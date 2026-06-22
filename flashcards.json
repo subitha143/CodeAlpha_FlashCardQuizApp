@@ -1,0 +1,14 @@
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a programming language."
+    },
+    {
+        "question": "What is HTML?",
+        "answer": "HTML is used to create web pages."
+    },
+    {
+        "question": "What is AI?",
+        "answer": "AI stands for Artificial Intelligence."
+    }
+]
